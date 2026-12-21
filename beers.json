@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T06:01:08.356Z",
-  "count": 124,
+  "generated_at": "2026-12-21T06:31:00.299Z",
+  "count": 125,
   "beers": [
     {
       "id": "8865534",
@@ -2103,6 +2103,22 @@
       "untappd_url": "https://untappd.com/b/omnipollo-church-jasper/7657863",
       "added_at": "2026-12-21T06:00:56.559Z",
       "image": "https://product-cdn.systembolaget.se/productimages/70540341/70540341_400.webp"
+    },
+    {
+      "id": "3011334",
+      "beer": "Arc Light DIPA",
+      "brewery": "Apex Brewing",
+      "style": "Imperial/Dubbel IPA",
+      "rating": 4.06,
+      "price_sek": 59.9,
+      "volume_ml": 440,
+      "abv": 8,
+      "votes": 147,
+      "launch_date": "2027-01-11",
+      "sb_url": "https://www.systembolaget.se/produkt/ol/apex-brewing-arc-light-dipa-3011334/",
+      "untappd_url": "https://untappd.com/b/apex-brewing-company-arc-light-dipa/7659551",
+      "added_at": "2026-12-21T06:30:56.321Z",
+      "image": "https://product-cdn.systembolaget.se/productimages/70527495/70527495_400.webp"
     }
   ]
 }
