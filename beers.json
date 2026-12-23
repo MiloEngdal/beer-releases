@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T08:41:25.473Z",
-  "count": 125,
+  "generated_at": "2026-12-23T06:00:10.409Z",
+  "count": 127,
   "beers": [
     {
       "id": "8865534",
@@ -2073,6 +2073,38 @@
       "untappd_url": "https://untappd.com/b/wax-wings-brewing-company-dancing-with-demons/3297183",
       "added_at": "2026-12-21T06:00:56.559Z",
       "image": "https://assets.untappd.com/site/brewery_logos/brewery-383060_338c7.jpeg"
+    },
+    {
+      "id": "8845303",
+      "beer": "Sabbra Kadabra",
+      "brewery": "Laugar Brewery",
+      "style": "Imperial porter och stout",
+      "rating": 4.1,
+      "price_sek": 129,
+      "volume_ml": 330,
+      "abv": 12,
+      "votes": 158,
+      "launch_date": "2026-12-30",
+      "sb_url": "https://www.systembolaget.se/produkt/ol/laugar-brewery-sabbra-kadabra-8845303/",
+      "untappd_url": "https://untappd.com/b/laugar-brewery-sabbra-kadabra/7694273",
+      "added_at": "2026-12-23T06:00:03.710Z",
+      "image": "https://assets.untappd.com/site/beer_logos/beer-7694273_4b2f5_sm.jpeg"
+    },
+    {
+      "id": "8847203",
+      "beer": "Reckless Riot",
+      "brewery": "Laugar Brewery",
+      "style": "Imperial porter och stout",
+      "rating": 4.04,
+      "price_sek": 129,
+      "volume_ml": 330,
+      "abv": 13,
+      "votes": 94,
+      "launch_date": "2026-12-30",
+      "sb_url": "https://www.systembolaget.se/produkt/ol/laugar-brewery-reckless-riot-8847203/",
+      "untappd_url": "https://untappd.com/b/laugar-brewery-reckless-riot/7694277",
+      "added_at": "2026-12-23T06:00:03.710Z",
+      "image": "https://assets.untappd.com/site/beer_logos/beer-7694277_42fe0_sm.jpeg"
     },
     {
       "id": "3372534",
