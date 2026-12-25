@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T06:00:10.409Z",
-  "count": 127,
+  "generated_at": "2026-12-25T06:31:23.586Z",
+  "count": 128,
   "beers": [
     {
       "id": "8865534",
@@ -2153,6 +2153,22 @@
       "untappd_url": "https://untappd.com/b/apex-brewing-company-arc-light-dipa/7659551",
       "added_at": "2026-12-21T06:30:56.321Z",
       "image": "https://product-cdn.systembolaget.se/productimages/70527495/70527495_400.webp"
+    },
+    {
+      "id": "1032732",
+      "beer": "Royal Cookie Monolith",
+      "brewery": "Funky Fluid",
+      "style": "Imperial porter och stout",
+      "rating": 4.17,
+      "price_sek": 89.9,
+      "volume_ml": 500,
+      "abv": 12,
+      "votes": 995,
+      "launch_date": "2027-01-15",
+      "sb_url": "https://www.systembolaget.se/produkt/ol/funky-fluid-royal-cookie-monolith-1032732/",
+      "untappd_url": "https://untappd.com/b/funky-fluid-royal-cookie-monolith/6845000",
+      "added_at": "2026-12-25T06:30:34.711Z",
+      "image": "https://product-cdn.systembolaget.se/productimages/70703876/70703876_400.webp"
     }
   ]
 }
